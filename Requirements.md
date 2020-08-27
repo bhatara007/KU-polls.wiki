@@ -6,5 +6,5 @@
 5. Everyone can see real time voting results before voting.
 6. Users can create their own polls.
 7. A poll title is not visible to the application before polls opening period.
-8. Notify when the poll that User voted has ended.
+8. Notify when the poll that user voted has ended.
 
