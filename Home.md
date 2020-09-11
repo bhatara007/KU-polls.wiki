@@ -2,4 +2,4 @@
 
 [[Requirements]]
 
-[[Iteraction1 Plan]]
+[[Iteration 1 plan]]
