@@ -13,9 +13,9 @@ In our second iteration, The goal add a new features for our poll website applic
 # Acceptance Criteria
 
 1. Interface that easy to use.
-2. The web application homepage can list all available polls.
-3. Any user and access to website and vote.
-4. Pass all unit tests.
+2. The web application homepage can list all available polls sorted by newest poll.
+3. Any visitors and access to website and vote.
+4. Passed all unit testing.
 5. All CSS styling work.
 6. Visitors can vote and result will correctly.
 7. All works done before due date.
