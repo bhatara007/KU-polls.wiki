@@ -1,6 +1,6 @@
 # Goal
 
-In our seconds iteration, The goal add a new features for our poll website application that we created in our first iteration that the admin can add the ending date for voting, improve the main page of our web-application helps user easier to used than previous versions.
+In our second iteration, The goal add a new features for our poll website application that we created in our first iteration that the admin can add the ending date for voting, improve the main page of our web-application helps user easier to used than previous versions.
 
 # Features
 
