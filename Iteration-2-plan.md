@@ -18,9 +18,10 @@ In our second iteration, The goal add a new features for our poll website applic
 4. Passed all unit testing.
 5. All CSS styling work.
 6. Visitors can vote and result will correctly.
-7. All works done before due date.
+7. All works done before due date 19/09/2020.
 
 # Retrospective
 
 1. Learned basic Django, Python, CSS, HTML for create polls Website Application.
 2. Improve Github skill about project process.
+3. Improve HTML skill to make a web-application that easier to use that previous version
