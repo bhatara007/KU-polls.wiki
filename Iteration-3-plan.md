@@ -4,8 +4,8 @@ In our third iteration for KU-polls application, The goal is to add user authent
 
 # Features
 
-1. User can't vote if they don't login
-2. Visitor can create their own username and password
+1. Visitor need to login before vote.
+2. Visitor can create their own username and password.
 3. User can vote 1 times for each in-period polls.
 
 # Acceptance Criteria
