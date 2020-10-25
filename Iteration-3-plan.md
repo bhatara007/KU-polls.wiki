@@ -11,7 +11,8 @@ In our third iteration for KU-polls application, The goal is to add user authent
 # Acceptance Criteria
 
 1. KU-polls Application that implement user authorization.
-2. Iteration3 will finished before due date (1/11/2020)
+2. All unit tests passed
+3. Iteration3 will finished before due date (1/11/2020)
 
 # Retrospective
 
